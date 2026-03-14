@@ -3,9 +3,13 @@ A simple console-based game where the computer tries to guess the player's age u
 
 # Features
 Asks the player for their height.
+
 Uses a fictional formula to estimate age.
+
 Compares the guess with the real age.
+
 Allows repeated gameplay.
+
 Simple, beginner‑friendly C++ code.
 
 ## How to Play
